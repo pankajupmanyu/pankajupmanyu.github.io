@@ -295,5 +295,26 @@ document.addEventListener('submit',e=>{if(e.target.matches('.cform'))send('conta
 .medals span{display:grid;place-items:center;width:74px;height:74px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff3bf,#c9a227 60%,#8a6d12);color:#0b132b;font-size:2.1rem;box-shadow:0 0 0 5px #c9a22740}
 .medals li:hover{transform:translateY(-8px);box-shadow:0 14px 28px #0b132b66}.medals li:hover span{rotate:72deg}.medals span{transition:rotate .5s}
 @media (prefers-reduced-motion:reduce){.medals li,.medals span{transition:none}}</style>
+<style>#progress{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#c9a227,#f5d77a);z-index:40}
+@media (prefers-reduced-motion:no-preference){
+main section{transition:opacity .8s ease,transform .8s ease}main section.wait{opacity:0;transform:translateY(36px)}
+.stats li{animation:up .7s ease both}.stats li:nth-child(2){animation-delay:.12s}.stats li:nth-child(3){animation-delay:.24s}.stats li:nth-child(4){animation-delay:.36s}@keyframes up{from{opacity:0;translate:0 30px}}
+.creds li{animation:up .6s ease both}.creds li:nth-child(even){animation-delay:.25s}
+.medals span{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 11px #c9a22718,0 0 26px #c9a227}}}
+</style>
+<div id="progress" aria-hidden="true"></div>
+<script>
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.transform='scaleX('+h.scrollTop/(h.scrollHeight-h.clientHeight||1)+')'},{passive:true});
+if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');o.unobserve(e.target)}}));
+document.querySelectorAll('main section').forEach(s=>{if(s.getBoundingClientRect().top>innerHeight){s.classList.add('wait');o.observe(s)}})}
+</script>
+<style>.tip{position:relative;cursor:help}
+.tip::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 10px);translate:-50% 6px;width:max-content;max-width:220px;padding:10px 14px;border-radius:10px;background:#fff;color:#14213d;border:2px solid #c9a227;font:400 .9rem/1.4 "Source Sans 3",sans-serif;text-align:center;box-shadow:0 10px 24px #0005;opacity:0;visibility:hidden;transition:.25s;z-index:30;pointer-events:none}
+.tip:hover::after,.tip:focus::after{opacity:1;visibility:visible;translate:-50% 0}</style>
+<script>
+const tips={'.stats li':['Banking, Retail, Education, Government and Energy','Enterprise delivery across industries','Engineers, architects, QA, DevOps and analytics professionals','AI-assisted requirements, test cases, documentation and reporting'],
+'.creds li':['Project Management Professional, PMI','Scaled Agile certification','Professional Scrum Master I','Professional Scrum Master II','Generative AI for project managers','Onshore–offshore governance and global teams','AI Centre of Excellence setup and adoption','Budgeting, forecasting and margin ownership','Automation, CI/CD and quality','Legacy systems to cloud-ready platforms']};
+for(const [q,t] of Object.entries(tips))document.querySelectorAll(q).forEach((el,i)=>{if(!t[i])return;el.classList.add('tip');el.dataset.tip=t[i];el.tabIndex=0});
+</script>
 </body>
 </html>
