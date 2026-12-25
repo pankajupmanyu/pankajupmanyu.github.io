@@ -1,34 +1,47 @@
+<div align="center">
+
 # Hi, I’m Pankaj Upmanyu 👋
 
-**AI & Digital Transformation Leader | Global Delivery Head | GCC & Captive Delivery**
+### Global Delivery Head | AI Transformation Leader | Program Management Leader | GCC Leader
 
-📍 Noida, India
+[![Website](https://img.shields.io/badge/Portfolio-14213D?style=for-the-badge&logo=githubpages&logoColor=white)](https://YOUR-USERNAME.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pankaj-upmanyu/)
+[![Email](https://img.shields.io/badge/Email-C9A227?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pankaj.upmanyu@gmail.com)
 
-Technology delivery leader with 19+ years of experience building and scaling global engineering teams across Banking, Retail, Education, Government and Energy. I focus on AI-first engineering, enterprise modernization and onshore–offshore delivery governance.
+</div>
 
-## 🚀 Highlights
+I build high-performing engineering organizations, scale AI-first delivery and drive enterprise transformation across Banking, Retail, Education, Government and Energy. 📍 Noida, India
 
-- Delivered 100+ enterprise projects and led 100+ member global teams
-- Built an AI Centre of Excellence that reduced manual effort by 35%
-- Delivered programs across India, Singapore, Malaysia and Dubai
-- Drove CMMI Level 5 compliance, QA automation and DevOps transformation
+| 19+ | 100+ | 100+ | 35% |
+|:---:|:---:|:---:|:---:|
+| years of experience | projects delivered | team members led | less manual effort through AI |
 
-## 🤖 What I’m working with
+## 🏆 Leadership impact
 
-Agentic AI workflows and rapid prototyping with Claude, Manus, Gemini, ChatGPT and Azure OpenAI.
+- **AI at scale:** established an AI Centre of Excellence with governance and reusable frameworks.
+- **AI products:** delivered interview analytics that improved assessment accuracy by 30%.
+- **Modernization:** led legacy transformation in Singapore and Malaysia with zero business disruption.
+- **Excellence:** drove CMMI Level 5 compliance, cut UAT cycles from 3–4 to 1–2 and sustained 95%+ CSAT.
 
-## 🛠️ Tech & tools
+## 🌍 GCC focus
 
-- **Cloud & data:** Azure, AWS, GCP, Azure Data Factory, Databricks
-- **DevOps & automation:** Git, Jenkins, Docker, Kubernetes, UiPath, Power Automate
-- **Analytics:** Power BI, Tableau, Advanced Excel
-- **Delivery:** Agile, Scrum, SAFe, Jira, Confluence, Azure DevOps
+Onshore–offshore operating models · AI Centres of Excellence · Portfolio and P&L governance · Global engineering teams
+
+## 🛠️ Technology
+
+**AI:** Azure OpenAI · OpenAI · Claude · Gemini · Manus  
+**Cloud and data:** Azure · AWS · GCP · Databricks · Power BI  
+**DevOps:** Git · Jenkins · Docker · Kubernetes · UiPath  
+**Delivery:** Agile · Scrum · SAFe · Jira · Azure DevOps
+
+## 🏅 Awards
+
+Business Operator Award · Top Performer Award · Pegasus Award · Star Performer
 
 ## 📜 Certifications
 
 PMP® · SAFe® Agilist · PSM I · PSM II · Generative AI for PMs
 
-## 📫 Get in touch
+---
 
-[pankaj.upmanyu@gmail.com](mailto:pankaj.upmanyu@gmail.com)  
-[LinkedIn](https://www.linkedin.com/in/pankaj-upmanyu/)
+**Open to conversations on GCC leadership, AI transformation and global delivery.**
