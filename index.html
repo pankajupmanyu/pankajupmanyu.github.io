@@ -130,6 +130,7 @@ main .cards div{background:var(--bg)}
 .side{flex-wrap:nowrap}.side .info{order:0}.side .photo{order:2;flex:none}
 @media (max-width:600px){.side{gap:10px}.side .photo{order:2;width:110px;height:110px;border-width:3px}.side .info{white-space:normal;min-width:0;overflow-wrap:anywhere;font-size:.85rem;padding:10px}}
 </style>
+<style>#cases p{margin-top:8px}</style>
 </head>
 <body>
 <header>
@@ -142,7 +143,7 @@ main .cards div{background:var(--bg)}
   
 <p><a class="cvbtn" download href="Pankaj_Upmanyu_Executive_Profile.pdf">⬇ Executive Profile (PDF)</a> <a class="cvbtn" download href="Pankaj_Upmanyu_Detailed_CV.pdf">⬇ Detailed CV (PDF)</a></p>
 </header>
-<nav class="top"><a href="#gcc">GCC</a><a href="#wins">Achievements</a><a href="#domains">Domains</a><a href="#projects">Projects</a><a href="#pm">Program management</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav>
+<nav class="top"><a href="#gcc">GCC</a><a href="#wins">Achievements</a><a href="#domains">Domains</a><a href="#cases">Case studies</a><a href="#projects">Projects</a><a href="#pm">Program management</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav>
 
 <div class="stats">
   <ul class="wrap">
@@ -184,6 +185,11 @@ main .cards div{background:var(--bg)}
 <section id="domains">
 <h2>Industry domains</h2>
 <div class="cards"><div><h3>Banking</h3><p>Enterprise banking applications, including a leading US bank</p></div><div><h3>Payments</h3><p>Payment domain experience with First Data</p></div><div><h3>Retail</h3><p>Enterprise retail technology programs</p></div><div><h3>Education</h3><p>AI and learning platforms</p></div><div><h3>Government</h3><p>Digital transformation and AI portals</p></div><div><h3>Energy</h3><p>Delivery for energy sector clients</p></div></div>
+</section>
+
+<section id="cases">
+<h2>Case studies</h2>
+<div class="cards"><div><h3>AI Centre of Excellence for Universities</h3><p><strong>Problem:</strong> Universities had no structured roadmap or central function for adopting AI.</p><p><strong>My role:</strong> As AVP Delivery, led the setup of the AI Centre of Excellence.</p><p><strong>Solution:</strong> Faculty training on AI and a student AI enablement programme.</p><p><strong>Result:</strong> 5 universities, 2,000 students and 185+ faculty members enabled.</p></div><div><h3>AI Student Assessment Reports</h3><p><strong>Problem:</strong> Marks alone did not show students their strengths, gaps or next steps.</p><p><strong>My role:</strong> As AVP, led delivery of the solution.</p><p><strong>Solution:</strong> AI-generated student reports with a SWOT analysis.</p><p><strong>Result:</strong> 2,000+ reports generated.</p></div><div><h3>AI-Enabled Team Productivity</h3><p><strong>Problem:</strong> Teams spent too much time writing requirements, test cases and documentation by hand.</p><p><strong>My role:</strong> Enabled the team to adopt AI tools.</p><p><strong>Solution:</strong> AI-assisted requirement analysis, test-case creation, documentation and reporting.</p><p><strong>Result:</strong> 35% less manual effort.</p></div><div><h3>Malaysia Legacy Modernization</h3><p><strong>Problem:</strong> Ageing monolithic systems were hard to scale, and modernization could not interrupt daily operations.</p><p><strong>My role:</strong> Delivery Head for the program.</p><p><strong>Solution:</strong> Moved legacy systems to scalable, cloud-ready platforms.</p><p><strong>Result:</strong> Zero business disruption.</p></div></div>
 </section>
 
 <section id="projects">
@@ -230,7 +236,7 @@ main .cards div{background:var(--bg)}
 
 <section id="awards">
 <h2>Awards and recognition</h2>
-<div class="cards"><div><h3>🏆 Business Operator Award</h3></div><div><h3>🏆 Top Performer Award</h3></div><div><h3>🏆 Pegasus Award</h3></div><div><h3>🏆 Star Performer</h3></div></div>
+<ul class="medals"><li><span aria-hidden="true">★</span>Business Operator Award</li><li><span aria-hidden="true">★</span>Top Performer Award</li><li><span aria-hidden="true">★</span>Pegasus Award</li><li><span aria-hidden="true">★</span>Star Performer</li></ul>
 </section>
 
 <footer id="contact">
@@ -282,5 +288,10 @@ if(h.endsWith('.pdf'))send('cv_download',{file_label:h});else if(h.includes('lin
 document.addEventListener('submit',e=>{if(e.target.matches('.cform'))send('contact_form_submit')});
 })();
 </script>
+<style>.medals{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;padding:0}
+.medals li{text-align:center;padding:26px 14px 20px;border-radius:18px;background:linear-gradient(160deg,#1f3358,#0b132b);border:1px solid #c9a227;color:#fff;font-weight:600;transition:transform .3s,box-shadow .3s}
+.medals span{display:grid;place-items:center;width:74px;height:74px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff3bf,#c9a227 60%,#8a6d12);color:#0b132b;font-size:2.1rem;box-shadow:0 0 0 5px #c9a22740}
+.medals li:hover{transform:translateY(-8px);box-shadow:0 14px 28px #0b132b66}.medals li:hover span{rotate:72deg}.medals span{transition:rotate .5s}
+@media (prefers-reduced-motion:reduce){.medals li,.medals span{transition:none}}</style>
 </body>
 </html>
