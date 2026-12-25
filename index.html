@@ -145,7 +145,7 @@ main .cards div{background:var(--bg)}
   
 <p><a class="cvbtn" download href="Pankaj_Upmanyu_Executive_Profile.pdf">⬇ Executive Profile (PDF)</a> <a class="cvbtn" download href="Pankaj_Upmanyu_Detailed_CV.pdf">⬇ Detailed CV (PDF)</a></p>
 </header>
-<nav class="top"><a href="#gcc">GCC</a><a href="#wins">Achievements</a><a href="#domains">Domains</a><a href="#cases">Case studies</a><a href="#projects">Projects</a><a href="#pm">Program management</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav>
+<nav class="top"><a href="#model">Leadership</a><a href="#gcc">GCC</a><a href="#wins">Achievements</a><a href="#domains">Domains</a><a href="#cases">Case studies</a><a href="#projects">Projects</a><a href="#pm">Program management</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav>
 
 <div class="stats">
   <ul class="wrap">
@@ -160,6 +160,11 @@ main .cards div{background:var(--bg)}
 <section id="about">
 <h2>Executive biography</h2>
 <p>Pankaj Upmanyu is a technology delivery and AI transformation leader with more than 19 years of experience across Banking, Retail, Education, Government and Energy. His career spans Accenture, CGI, Infosys, Apar Technologies and Taskone Technologies, where he serves as AVP, Delivery. He builds global engineering teams, establishes AI Centres of Excellence and links delivery quality to business outcomes.</p>
+</section>
+
+<section id="model">
+<h2>My leadership model</h2>
+<ol class="flow"><li><span>01</span><h3>Build</h3><p>Global teams</p><strong>100+ members led</strong></li><li><span>02</span><h3>Govern</h3><p>Onshore–offshore delivery</p><strong>CMMI Level 5 compliance</strong></li><li><span>03</span><h3>Transform</h3><p>AI and modernization</p><strong>35% less manual effort</strong></li><li><span>04</span><h3>Deliver</h3><p>Client value</p><strong>95%+ satisfaction</strong></li></ol>
 </section>
 
 <section id="gcc">
@@ -316,5 +321,21 @@ const tips={'.stats li':['Banking, Retail, Education, Government and Energy','En
 '.creds li':['Project Management Professional, PMI','Scaled Agile certification','Professional Scrum Master I','Professional Scrum Master II','Generative AI for project managers','Onshore–offshore governance and global teams','AI Centre of Excellence setup and adoption','Budgeting, forecasting and margin ownership','Automation, CI/CD and quality','Legacy systems to cloud-ready platforms']};
 for(const [q,t] of Object.entries(tips))document.querySelectorAll(q).forEach((el,i)=>{if(!t[i])return;el.classList.add('tip');el.dataset.tip=t[i];el.tabIndex=0});
 </script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+h1,h2,#cases h3{font-family:"Playfair Display",Georgia,serif!important}
+body{background:linear-gradient(180deg,#f8f6f1,#efeadd)}
+main section{border:0!important;border-radius:6px!important;box-shadow:0 18px 50px #0b132b14!important;padding:44px!important;margin-top:36px!important}
+section h2{font-size:2.1rem}
+.cards div{border:0!important;border-left:3px solid #c9a227!important;border-radius:4px!important;transition:transform .3s,box-shadow .3s}
+.cards div:hover{box-shadow:0 14px 30px #0b132b1f!important}
+.stats li{border-radius:4px!important;border:1px solid #c9a227!important;text-align:center;box-shadow:0 14px 30px #0b132b33}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:0}
+.flow li{position:relative;padding:28px 18px;text-align:center;color:#fff;background:linear-gradient(160deg,#1f3358,#0b132b);border-top:4px solid #c9a227;border-radius:4px}
+.flow li:not(:last-child)::after{content:"›";position:absolute;right:-23px;top:45%;font-size:2.4rem;line-height:1;color:#c9a227}
+.flow span{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 14px;border:2px solid #c9a227;border-radius:50%;color:#f5d77a;font-weight:600}
+#model h3{color:#f5d77a!important;font-size:1.35rem}.flow strong{display:block;margin-top:14px;padding-top:12px;border-top:1px solid #ffffff33}
+@media (max-width:760px){.flow{grid-template-columns:1fr}.flow li:not(:last-child)::after{content:"⌄";right:50%;top:auto;bottom:-27px}main section{padding:24px 18px!important}}
+</style>
 </body>
 </html>
