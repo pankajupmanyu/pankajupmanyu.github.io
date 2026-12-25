@@ -209,11 +209,11 @@ main .cards div{background:var(--bg)}
 <section id="experience">
   <h2>Experience</h2>
   <ol class="path">
-    <li><h3>AVP, Delivery at Taskone Technologies</h3><span>Oct 2024 to present</span><p>Established an AI Centre of Excellence and own product strategy and delivery.</p></li>
-    <li><h3>Delivery Head at Apar Technologies</h3><span>May 2019 to Oct 2024</span><p>Led 100+ engineering, QA, DevOps and analytics professionals.</p></li>
-    <li><h3>Senior Program Manager at Infosys</h3><span>Oct 2018 to May 2019</span><p>Program delivery, risk management and DevOps pre-sales.</p></li>
-    <li><h3>Project Manager at CGI</h3><span>Jan 2012 to Sep 2018</span><p>Legacy modernization, automation and test strategy.</p></li>
-    <li><h3>Lead Analyst at Accenture</h3><span>Jan 2007 to Jan 2012</span><p>Enterprise banking application support and quality engineering.</p></li>
+    <li><h3><i class="co" aria-hidden="true">T</i>AVP, Delivery at Taskone Technologies</h3><span>Oct 2024 to present</span><p>Established an AI Centre of Excellence and own product strategy and delivery.</p></li>
+    <li><h3><i class="co" aria-hidden="true">A</i>Delivery Head at Apar Technologies</h3><span>May 2019 to Oct 2024</span><p>Led 100+ engineering, QA, DevOps and analytics professionals.</p></li>
+    <li><h3><i class="co" aria-hidden="true">I</i>Senior Program Manager at Infosys</h3><span>Oct 2018 to May 2019</span><p>Program delivery, risk management and DevOps pre-sales.</p></li>
+    <li><h3><i class="co" aria-hidden="true">C</i>Project Manager at CGI</h3><span>Jan 2012 to Sep 2018</span><p>Legacy modernization, automation and test strategy.</p></li>
+    <li><h3><i class="co" aria-hidden="true">A</i>Lead Analyst at Accenture</h3><span>Jan 2007 to Jan 2012</span><p>Enterprise banking application support and quality engineering.</p></li>
   </ol>
 </section>
 
@@ -265,5 +265,22 @@ requestAnimationFrame(function f(ts){s??=ts;const p=Math.min((ts-s)/1500,1);b.te
 .creds{grid-column:1/-1;margin-top:18px;max-width:500px}.creds p{color:#f5d77a;font-weight:600;margin:8px 0 6px}
 .creds ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.creds li{padding:4px 14px;border:1px solid #c9a227;border-radius:30px;font-size:.95rem;background:#ffffff0f}
 @media (max-width:600px){.side{column-gap:10px}}</style>
+<style>.co{display:grid;place-items:center;width:44px;height:44px;margin-bottom:10px;border-radius:12px;background:#14213d;border:2px solid #c9a227;color:#f5d77a;font-style:normal;font-size:1.3rem}</style>
+<div id="consent" hidden>This site uses Google Analytics cookies to count visits. <button data-c="yes">Accept</button> <button data-c="no">Decline</button></div>
+<style>#consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:640px;margin:auto;padding:14px 18px;border-radius:14px;background:#0b132b;color:#fff;border:1px solid #c9a227;text-align:center}
+#consent[hidden]{display:none}#consent button{font:inherit;margin-left:8px;padding:4px 18px;border-radius:20px;border:1px solid #c9a227;background:transparent;color:#fff;cursor:pointer}</style>
+<script>
+(()=>{const ID='G-B7T2SQ17BW',box=document.getElementById('consent');let on=false,choice;
+function start(){on=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID);
+const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s)}
+try{choice=localStorage.getItem('consent')}catch(e){}
+if(choice==='yes')start();else if(choice!=='no')box.hidden=false;
+box.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{localStorage.setItem('consent',b.dataset.c)}catch(e){}box.hidden=true;if(b.dataset.c==='yes')start()});
+const send=(n,p)=>{if(on)gtag('event',n,p)};
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+if(h.endsWith('.pdf'))send('cv_download',{file_label:h});else if(h.includes('linkedin.com'))send('linkedin_click');else if(h.startsWith('mailto:'))send('email_click')});
+document.addEventListener('submit',e=>{if(e.target.matches('.cform'))send('contact_form_submit')});
+})();
+</script>
 </body>
 </html>

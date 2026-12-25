@@ -315,5 +315,21 @@ html[data-theme] #contact{background:linear-gradient(120deg,#0e7490,#6d28d9,#be1
 <style>#pm{--c:#c084fc}</style>
 <style>.cform{display:grid;gap:10px;max-width:480px;margin:20px auto;text-align:left}.cform :is(input,textarea){font:inherit;padding:12px;border:0;border-radius:8px;background:#fff;color:#14213d}.cform button{font:600 1rem inherit;padding:12px;border:2px solid #fff;border-radius:30px;background:transparent;color:#fff;cursor:pointer}.cvbtn{margin-right:8px}</style>
 <style>#awards{--c:#fbbf24}</style>
+<div id="consent" hidden>This site uses Google Analytics cookies to count visits. <button data-c="yes">Accept</button> <button data-c="no">Decline</button></div>
+<style>#consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:640px;margin:auto;padding:14px 18px;border-radius:14px;background:#0b132b;color:#fff;border:1px solid #c9a227;text-align:center}
+#consent[hidden]{display:none}#consent button{font:inherit;margin-left:8px;padding:4px 18px;border-radius:20px;border:1px solid #c9a227;background:transparent;color:#fff;cursor:pointer}</style>
+<script>
+(()=>{const ID='G-B7T2SQ17BW',box=document.getElementById('consent');let on=false,choice;
+function start(){on=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ID);
+const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s)}
+try{choice=localStorage.getItem('consent')}catch(e){}
+if(choice==='yes')start();else if(choice!=='no')box.hidden=false;
+box.querySelectorAll('button').forEach(b=>b.onclick=()=>{try{localStorage.setItem('consent',b.dataset.c)}catch(e){}box.hidden=true;if(b.dataset.c==='yes')start()});
+const send=(n,p)=>{if(on)gtag('event',n,p)};
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+if(h.endsWith('.pdf'))send('cv_download',{file_label:h});else if(h.includes('linkedin.com'))send('linkedin_click');else if(h.startsWith('mailto:'))send('email_click')});
+document.addEventListener('submit',e=>{if(e.target.matches('.cform'))send('contact_form_submit')});
+})();
+</script>
 </body>
 </html>
